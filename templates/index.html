@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ArenLatte — Rekomendasi Kopi</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="layout">
+    <div class="backdrop" id="backdrop"></div>
+
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 10h13v4a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5v-4z"/>
+            <path d="M17 11h1.6a2.6 2.6 0 0 1 0 5.2H17"/>
+            <path d="M8.5 7.2c0-1.2 1-1.4 1-2.6M12.2 7.2c0-1.2 1-1.4 1-2.6"/>
+          </svg>
+        </span>
+        <div class="brand-text">
+          <span class="brand-name">ArenLatte</span>
+          <span class="brand-tagline">Rekomendasi Kopi</span>
+        </div>
+      </div>
+
+      <div class="sidebar-top">
+        <button id="new-chat-btn" type="button">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+            <path d="M12 5v14M5 12h14"/>
+          </svg>
+          Percakapan baru
+        </button>
+      </div>
+
+      <nav id="history-list" class="history" aria-label="Riwayat percakapan"></nav>
+
+      <div class="sidebar-foot">
+        <svg class="foot-bean" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+          <ellipse cx="12" cy="12" rx="7" ry="9.5" transform="rotate(20 12 12)"/>
+          <path d="M8.5 4.5c3 3.5 3 11.5 7 15"/>
+        </svg>
+        <span>ArenLatte &middot; Riwayat tersimpan lokal</span>
+      </div>
+    </aside>
+
+    <div class="app">
+      <header>
+        <button id="menu-btn" type="button" title="Tampilkan riwayat" aria-label="Tampilkan riwayat">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+        </button>
+        <div class="title">
+          <span class="logo" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 10h13v4a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5v-4z"/>
+              <path d="M17 11h1.6a2.6 2.6 0 0 1 0 5.2H17"/>
+              <path d="M8.5 7.2c0-1.2 1-1.4 1-2.6M12.2 7.2c0-1.2 1-1.4 1-2.6"/>
+            </svg>
+          </span>
+          <div>
+            <h1>ArenLatte</h1>
+            <p>Rekomendasi Kopi &middot; 12 Brand Lokal Indonesia</p>
+          </div>
+        </div>
+        <button id="reset-btn" type="button" title="Mulai percakapan baru">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 5v14M5 12h14"/>
+          </svg>
+          <span>Baru</span>
+        </button>
+      </header>
+
+      <main id="chat" class="chat"></main>
+
+      <div class="examples">
+        <span>Coba tanya:</span>
+        <button type="button" class="chip">Aku mau es kopi susu yang manis</button>
+        <button type="button" class="chip">Rekomendasi kopi strong buat begadang</button>
+        <button type="button" class="chip">Yang seger-seger buat siang hari</button>
+        <button type="button" class="chip">Top 10 kopi</button>
+      </div>
+
+      <form id="chat-form" class="composer" autocomplete="off">
+        <div class="composer-inner">
+          <input id="chat-input" type="text" placeholder="Ketik preferensi kopi kamu..." autofocus>
+          <button type="submit" aria-label="Kirim pesan">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 12h15M13 6l6 6-6 6"/>
+            </svg>
+          </button>
+        </div>
+      </form>
+      <p class="hint">Pesan pertama agak lama karena model AI sedang dimuat. Jangan kirim dua kali ya.</p>
+    </div>
+  </div>
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

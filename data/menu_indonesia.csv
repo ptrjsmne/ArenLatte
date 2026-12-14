@@ -1,0 +1,199 @@
+name,brand,category,serving,price_idr,description
+Kopi Kenangan Mantan,Kopi Kenangan,kopi susu,dingin/panas,18000,"Es kopi susu dengan gula aren asli Indonesia, manisnya pas dan kopinya tetap terasa"
+Light Kopi Kenangan Mantan,Kopi Kenangan,kopi susu,dingin/panas,18000,"Kopi susu gula aren dengan biji arabika low acid dari Banjarnegara, lebih ringan di lambung"
+Kopi Kenangan Masa Lalu,Kopi Kenangan,kopi susu,dingin/panas,18000,Es kopi susu yang lebih creamy dan lembut
+Kopi Kenangan Mantan with Sultan Boba,Kopi Kenangan,kopi susu,dingin,24000,Kopi susu gula aren dengan boba yang manis dan kenyal
+Kopi Kelapa,Kopi Kenangan,kopi susu,dingin,19000,"Es kopi susu dengan air kelapa segar, ringan dan menyegarkan"
+Kenangan Latte,Kopi Kenangan,kopi susu,dingin/panas,24000,"Latte dengan susu segar, lembut dan creamy"
+Cappuccino,Kopi Kenangan,kopi susu,dingin/panas,19000,Espresso dengan susu dan buih susu yang tebal
+Americano,Kopi Kenangan,kopi hitam,dingin/panas,15000,"Espresso dicampur air mineral, kopi hitam tanpa gula, rasanya bold"
+Light Americano,Kopi Kenangan,kopi hitam,dingin/panas,15000,"Kopi hitam dari biji arabika low acid Banjarnegara, lebih ringan dan tidak terlalu asam"
+Dua Shot Iced Shaken,Kopi Kenangan,kopi hitam,dingin,22000,"Double shot espresso yang strong, disajikan dingin"
+Mocha Latte,Kopi Kenangan,kopi susu,dingin/panas,28000,Perpaduan kopi dan cokelat yang manis dan lembut
+Mocha Latte with Sultan Boba,Kopi Kenangan,kopi susu,dingin,32000,"Espresso, susu, cokelat asli dan boba yang kenyal"
+Avocado Coffee,Kopi Kenangan,kopi susu,dingin,26000,Perpaduan alpukat dan kopi yang creamy
+100% Cokelat,Kopi Kenangan,non-kopi,dingin/panas,22000,"Bubuk cokelat asli dengan susu, manis dan creamy, tanpa kopi"
+Cokelat Salted Caramel with Sultan Boba,Kopi Kenangan,non-kopi,dingin,30000,Cokelat asli dengan saus karamel gurih dan boba yang kenyal
+Matcha Latte,Kopi Kenangan,non-kopi,dingin/panas,26000,"Green tea latte yang lembut, manisnya bisa diatur"
+Earl Grey Milk Tea,Kopi Kenangan,teh,dingin/panas,22000,Teh susu dengan aroma earl grey yang wangi
+Kenangan Milk Tea with Sultan Boba,Kopi Kenangan,teh,dingin,22000,Black tea dengan susu segar dan boba yang kenyal
+Susu Regal,Kopi Kenangan,non-kopi,dingin,24000,Susu segar dengan remahan biskuit regal yang manis
+Seliter Kenangan Kopi Kenangan Mantan,Kopi Kenangan,kopi susu,dingin,85000,"Kopi susu gula aren ukuran 1 liter, pas untuk berbagi"
+Es Kopi Susu,Janji Jiwa,kopi susu,dingin,18000,"Espresso, susu segar dan gula aren, manisnya seimbang dengan pahit kopi"
+Es Kopi Hitam,Janji Jiwa,kopi hitam,dingin,15000,"Kopi hitam yang strong dan pahit, tanpa susu dan tanpa gula berlebih"
+Es Americano,Janji Jiwa,kopi hitam,dingin,15000,"Espresso dan air mineral, kopi hitam yang ringan dan menyegarkan"
+Latte,Janji Jiwa,kopi susu,dingin/panas,20000,"Espresso dan susu segar, lembut dan creamy"
+Caramel Latte,Janji Jiwa,kopi susu,dingin,23000,"Espresso, susu segar dan karamel yang manis"
+Vanilla Latte,Janji Jiwa,kopi susu,dingin,23000,"Espresso, susu segar dan vanilla yang wangi"
+Hazelnut Latte,Janji Jiwa,kopi susu,dingin,23000,"Espresso, susu segar dan hazelnut yang gurih"
+Caramel Macchiato,Janji Jiwa,kopi susu,dingin,23000,"Espresso, susu segar, karamel dan krim macchiato yang creamy"
+Kopi Dolce,Janji Jiwa,kopi susu,dingin,20000,Espresso dan susu dolce yang manis dan lembut
+Es Coco Presso,Janji Jiwa,kopi susu,dingin,18000,"Espresso dan air kelapa, segar dengan rasa kopi yang tetap terasa"
+Es Kopi Soklat,Janji Jiwa,kopi susu,dingin,20000,"Espresso, susu segar dan cokelat yang manis"
+Es Kopi Pokat,Janji Jiwa,kopi susu,dingin,28000,"Espresso, buah alpukat dan es krim cokelat, creamy dan mengenyangkan"
+Kopi Pandan,Janji Jiwa,kopi susu,dingin,22000,"Espresso, susu segar dan pandan yang wangi dan lembut"
+Kopi Milo,Janji Jiwa,kopi susu,dingin,22000,"Espresso, susu segar dan milo yang manis dan creamy"
+Caramel Creamy,Janji Jiwa,kopi susu,dingin,23000,Kopi susu karamel yang creamy dan manis
+Hazelnut Mocha,Janji Jiwa,kopi susu,dingin,23000,"Perpaduan cokelat dan hazelnut dengan kopi, manis dan gurih"
+Java Caramel with Oreo,Janji Jiwa,kopi susu,dingin,25000,"Karamel creamy, kopi, dengan remahan Oreo yang renyah"
+Cold Brew,Janji Jiwa,kopi hitam,dingin,23000,"Kopi seduh dingin yang halus, strong dan rendah asam"
+Sweetened Cold Brew,Janji Jiwa,kopi hitam,dingin,23000,Cold brew dengan tambahan manis yang segar
+Soy Coffee Latte,Janji Jiwa,kopi susu,dingin,25000,"Espresso dengan susu kedelai yang lembut, alternatif tanpa susu sapi"
+Es Susu Soklat,Janji Jiwa,non-kopi,dingin,18000,"Susu segar dan cokelat yang manis, tanpa kopi"
+Soklat Berry,Janji Jiwa,non-kopi,dingin,28000,Cokelat dengan berry yang segar dan manis
+Es Madu Yuzu,Janji Jiwa,non-kopi,dingin,25000,"Madu dan yuzu yang segar, asam manis menyegarkan"
+Es Yoghurt Yuzu,Janji Jiwa,non-kopi,dingin,28000,Yoghurt dan yuzu yang segar dan sedikit asam
+Susu Arome Regal,Janji Jiwa,non-kopi,dingin,22000,"Susu segar, sirup arome dan regal yang manis"
+Earl Grey,Janji Jiwa,teh,dingin/panas,18000,Teh hitam earl grey yang harum dan menenangkan
+Teh Cincau Pandan,Janji Jiwa,teh,dingin,20000,Teh dengan cincau dan pandan yang segar
+Brown Sugar Earl Grey Milk Tea,Janji Jiwa,teh,dingin,25000,Brown sugar dan teh susu earl grey yang manis dan wangi
+Iced Americano,Fore Coffee,kopi hitam,dingin,23000,"Satu shot espresso dicampur air, seimbang dan menyegarkan"
+Hot Americano,Fore Coffee,kopi hitam,panas,23000,"Satu shot espresso dicampur air, kopi hitam klasik yang ringan"
+Iced Manuka Americano,Fore Coffee,kopi hitam,dingin,29000,"Americano dengan madu manuka, manis alami dan menambah energi"
+Hot Manuka Americano,Fore Coffee,kopi hitam,panas,29000,Americano dengan madu manuka yang hangat dan manis alami
+Iced Triple Peach Americano,Fore Coffee,kopi hitam,dingin,29000,Kopi dengan tiga jenis persik dan aroma elderflower yang segar
+Berry Manuka Americano,Fore Coffee,kopi hitam,dingin,31000,"Stroberi dan madu manuka dengan kopi, segar dan manis"
+Iced Dirty Matchapresso,Fore Coffee,kopi susu,dingin,31000,Campuran matcha dan espresso yang berani dan unik
+Iced Malty Latte,Fore Coffee,kopi susu,dingin,27000,Cafe malt latte yang manis dan mantap
+Iced Bumi Latte,Fore Coffee,kopi susu,dingin,25000,Saus karamel dan butterscotch dengan kopi asli Indonesia
+Iced Cappuccino,Fore Coffee,kopi susu,dingin,29000,"Espresso dan susu dengan busa tebal, tanpa gula tambahan"
+Double Iced Shaken Latte,Fore Coffee,kopi susu,dingin,33000,"Dua shot espresso dengan susu dan krim, strong dan creamy"
+Iced Café Latte,Fore Coffee,kopi susu,dingin,29000,"Espresso dan susu dengan busa tipis, lembut tanpa gula tambahan"
+Nutty Oat Latte,Fore Coffee,kopi susu,dingin,39000,"Espresso dengan susu oat dan rasa kacang hazelnut, creamy dan gurih"
+Iced Caramel Praline Macchiato,Fore Coffee,kopi susu,dingin,34000,Latte dengan saus praline dan karamel yang manis
+Hot Espresso,Fore Coffee,kopi hitam,panas,21000,"Ekstrak biji kopi arabika murni, pekat dan penuh karakter"
+Iced Kopi Dari Tani,Fore Coffee,kopi susu,dingin,25000,Kopi Indonesia yang kuat berpadu dengan gula aren asli
+Iced Butterscotch Sea Salt Latte,Fore Coffee,kopi susu,dingin,33000,Butterscotch dan house blend dengan krim sea salt yang lembut
+Iced Buttercream Latte,Fore Coffee,kopi susu,dingin,33000,Buttercream coffee di atas caramel latte yang manis dan creamy
+Iced Aren Latte,Fore Coffee,kopi susu,dingin,29000,"Gula aren alami berpadu dengan espresso premium, menu terlaris"
+Iced Pandan Latte,Fore Coffee,kopi susu,dingin,29000,Latte dengan rasa dan aroma pandan alami yang unik
+Aceh Gayo,Fore Coffee,kopi hitam,dingin/panas,24000,"Kopi aromatik dengan catatan cokelat, butterscotch dan rempah"
+Toraja Sapan,Fore Coffee,kopi hitam,dingin/panas,24000,"Kopi aromatik dengan catatan jeruk, rempah dan molase"
+Bali Kintamani,Fore Coffee,kopi hitam,dingin/panas,24000,Kopi aromatik dengan catatan buah dan jeruk yang segar
+Dark Chocolate,Fore Coffee,non-kopi,dingin/panas,34000,"Cokelat hitam 100 persen dengan susu, pekat dan manis"
+Matcha Green Tea,Fore Coffee,non-kopi,dingin/panas,34000,"Bubuk matcha spesial dengan susu segar, lembut"
+Classic Milo,Fore Coffee,non-kopi,dingin/panas,25000,Minuman cokelat malt klasik dengan susu krim
+Caramel Praline Coffee Ice Blended,Fore Coffee,kopi susu,dingin,34000,"Latte blend dengan saus praline dan karamel, dingin dan creamy"
+Matcha Ice Blended,Fore Coffee,non-kopi,dingin,34000,Matcha creamy dengan susu segar dan es
+Iced Coco Peach Fusion,Fore Coffee,non-kopi,dingin,29000,"Persik, leci, jeruk sitrus dan air kelapa yang segar"
+Hibiscus Lychee Peach Yakult,Fore Coffee,non-kopi,dingin,29000,"Beri, kembang sepatu dan yakult yang segar"
+Sunny Citrus Jasmine,Fore Coffee,non-kopi,dingin,29000,"Buah tropikal, madu manuka dan teh melati yang asam manis menyegarkan"
+Es Kopi Susu Tetangga,Kopi Tuku,kopi susu,dingin,20000,"Es kopi susu legendaris Tuku, latte dengan creamer dan gula aren yang manisnya pas"
+Kopi Susu Tetangga,Kopi Tuku,kopi susu,dingin/panas,20000,"Kopi susu gula aren khas Tuku, disajikan panas atau dingin"
+Es Kopi Hitam Tetangga,Kopi Tuku,kopi hitam,dingin,18000,"Espresso dengan air dingin, kopi hitam yang ringan dan segar"
+Kopi Hitam Tetangga,Kopi Tuku,kopi hitam,panas,18000,"Espresso dengan air panas, kopi hitam klasik yang ringan"
+Cappuccino,Kopi Tuku,kopi susu,dingin/panas,31000,Espresso dengan susu dan busa tebal yang lembut
+Latte,Kopi Tuku,kopi susu,dingin/panas,31000,Espresso dan susu segar yang lembut
+Mocha,Kopi Tuku,kopi susu,dingin/panas,35000,"Espresso, susu dan cokelat yang manis"
+Caramel,Kopi Tuku,kopi susu,dingin/panas,35000,Latte karamel yang manis dan creamy
+Long Black,Kopi Tuku,kopi hitam,dingin/panas,28000,Kopi hitam pekat tanpa susu yang strong
+Cold Drip Sore,Kopi Tuku,kopi hitam,dingin,28000,Kopi seduh dingin slow brew yang halus dan strong
+Teh Jawa,Kopi Tuku,teh,dingin/panas,22000,Teh Jawa yang harum dan menenangkan
+Es Susu Aren,Kopi Tuku,non-kopi,dingin,25000,Susu segar dengan gula aren yang manis
+Es Teh Remon,Kopi Tuku,teh,dingin,26000,Teh dengan sereh dan lemon yang segar
+Iced Chocolate,Kopi Tuku,non-kopi,dingin,25000,Cokelat dingin yang manis dan creamy
+Kopi Soe Goela Merah,Kopi Soe,kopi susu,dingin,18000,"Kopi susu khas Kopi Soe dengan gula merah, manisnya pas"
+Es Kopi Rum,Kopi Soe,kopi susu,dingin,22000,Es kopi susu dengan sentuhan perisa rum khas Kopi Soe
+Es Kopi Caramel,Kopi Soe,kopi susu,dingin,28000,Kopi susu dengan saus karamel yang manis
+Es Dalsoe,Kopi Soe,kopi susu,dingin,29000,Kopi dalgona dengan topping cokelat crunchy yang renyah
+Kopi Hitam,Kopi Soe,kopi hitam,dingin/panas,15000,"Kopi hitam khas Kopi Soe, gulanya bisa diatur"
+Kopi Soe Iced Shaken,Kopi Soe,kopi susu,dingin,25000,Double espresso dengan susu yang lebih creamy
+Kopi Soe Spanish Latte,Kopi Soe,kopi susu,dingin/panas,25000,Kopi susu khas Spanyol racikan Kopi Soe
+Kopi Soe Pandan,Kopi Soe,kopi susu,dingin/panas,26000,Kopi susu dengan sirup pandan yang wangi
+Es Kopi Soe Soya,Kopi Soe,kopi susu,dingin,23000,Kopi susu dengan susu soya yang lembut
+Es Kopi Soe Roegal,Kopi Soe,kopi susu,dingin,24000,Es roegal dengan perpaduan espresso yang spesial
+Es Roegal,Kopi Soe,non-kopi,dingin,24000,Susu dan biskuit regal khas Kopi Soe
+Matcha Latte,Kopi Soe,non-kopi,dingin,28000,Matcha khas Kopi Soe yang lembut
+Cokelat,Kopi Soe,non-kopi,dingin/panas,23000,Cokelat dengan rasa yang kaya khas Kopi Soe
+Es Thai Tea,Kopi Soe,teh,dingin,15000,Thai tea ala Kopi Soe yang manis
+Es Kopi Kulo,Kopi Kulo,kopi susu,dingin,18000,Es kopi susu khas Kulo yang manis dan segar
+Es Kopi Item,Kopi Kulo,kopi hitam,dingin,16000,Es kopi hitam khas Kulo yang strong
+Es Kopi Baileys,Kopi Kulo,kopi susu,dingin,26000,"Espresso, susu, gula kelapa dan baileys non alkohol"
+Es Kopi diRegalin,Kopi Kulo,kopi susu,dingin,25000,Es kopi dengan biskuit regal yang manis
+Es Kopi Keju,Kopi Kulo,kopi susu,dingin,28000,Es kopi dengan keju yang gurih dan creamy
+Es Kopi SpeKULO,Kopi Kulo,kopi susu,dingin,26000,Es kopi spesial Kulo yang creamy
+Es Kopi Nam,Kopi Kulo,kopi susu,dingin,19000,Kopi ala Vietnam dengan susu kental manis
+Es Kulocado,Kopi Kulo,kopi susu,dingin,24000,Es Kopi Kulo dengan alpukat yang creamy
+Avocatto Choco,Kopi Kulo,kopi susu,dingin,29000,"Espresso, alpukat segar dan es krim cokelat"
+Coco Latte,Kopi Kulo,kopi susu,dingin,21000,"Air kelapa, susu dan espresso yang segar"
+Coffeenade,Kopi Kulo,kopi hitam,dingin,23000,Espresso dengan tonic water dan lemon yang segar
+Kopi Kulo,Kopi Kulo,kopi susu,panas,18000,Kopi susu khas Kulo disajikan panas
+Matcha Latte,Kopi Kulo,non-kopi,dingin/panas,23000,Matcha latte yang lembut
+Es Kopi Main Hati,Kopi Lain Hati,kopi susu,dingin,18000,"Espresso, susu dan gula aren, menu andalan Lain Hati"
+Es Kopi Lajang,Kopi Lain Hati,kopi susu,dingin,18000,Espresso dan susu yang simpel dan ringan
+Es Kopi Asmara,Kopi Lain Hati,kopi susu,dingin,18000,"Espresso, susu, gula cair dan machiato"
+Es Kopi Rindu,Kopi Lain Hati,kopi susu,dingin,24000,"Espresso, susu, gula aren dan machiato yang manis"
+Es Kopi Valakor,Kopi Lain Hati,kopi susu,dingin,23000,"Espresso, susu dan vanilla latte yang wangi"
+Es Kopi Tikung,Kopi Lain Hati,kopi susu,dingin,23000,"Espresso, susu dan tiramisu yang lembut"
+Es Kopi LDR,Kopi Lain Hati,kopi hitam,dingin,12000,"Espresso dan air mineral, kopi hitam yang ringan"
+Es Kopi Patah Hati,Kopi Lain Hati,kopi susu,dingin,21000,"Espresso, susu dan keju yang gurih"
+Es Kopi Jatuh Cinta,Kopi Lain Hati,kopi susu,dingin,24000,Cadbury dan espresso yang manis
+Es Kopi Pak Muh,Kopi Lain Hati,kopi susu,dingin,26000,"Espresso, karamel dan machiato yang manis"
+Es Kopi Terkece,Kopi Lain Hati,kopi susu,dingin,23000,"Espresso, susu, biskuit Troy dan sirup karamel"
+Es Kopi Advokat,Kopi Lain Hati,kopi susu,dingin,26000,"Espresso, jus alpukat dan es krim cokelat yang creamy"
+Es Komika,Kopi Lain Hati,kopi susu,dingin,22000,Espresso dan susu dengan salted caramel
+Es Kopsus Aren,Kopi Anomali,kopi susu,dingin,22000,"Es kopi susu gula aren khas Anomali, menu paling laris"
+Cappuccino,Kopi Anomali,kopi susu,dingin/panas,44000,Espresso dengan susu dan busa tebal
+Café Latte,Kopi Anomali,kopi susu,dingin/panas,44000,Espresso dan susu segar yang lembut
+Caramel Latte,Kopi Anomali,kopi susu,dingin/panas,48400,Latte dengan saus karamel yang manis
+Hazelnut Latte,Kopi Anomali,kopi susu,dingin/panas,48400,Latte hazelnut yang gurih
+Kopi Susu Gula Aren,Kopi Anomali,kopi susu,dingin/panas,46000,"Espresso, susu segar dan gula aren"
+Sumatra Dolok Sanggul,Kopi Anomali,kopi hitam,dingin/panas,43000,Kopi single origin Sumatra dengan karakter kuat
+Aceh Gayo,Kopi Anomali,kopi hitam,dingin/panas,43000,Kopi single origin Aceh Gayo yang harum
+Toraja Sapan,Kopi Anomali,kopi hitam,dingin/panas,43000,Kopi single origin Toraja yang kaya rasa
+Single Espresso,Kopi Anomali,kopi hitam,panas,26000,Satu shot espresso pekat
+Americano,Kopi Anomali,kopi hitam,dingin/panas,31000,"Espresso dan air, kopi hitam yang ringan"
+Green Tea Latte,Kopi Anomali,non-kopi,dingin/panas,48400,Green tea latte yang lembut
+Es Kopi Nako,Kopi Nako,kopi susu,dingin,23000,Es kopi susu creamy kental khas Nako
+Es Kopi Nako Se-trong,Kopi Nako,kopi susu,dingin,25000,Es Kopi Nako dengan kopi yang lebih nampol
+Es Kopi Sayang,Kopi Nako,kopi susu,dingin,25000,"Kopi, susu dan madu yang manis lembut"
+Es Kopi Nako Duren,Kopi Nako,kopi susu,dingin,29000,Kopi susu dengan duren asli yang creamy
+Nakopresso,Kopi Nako,kopi susu,dingin,23000,"Espresso, susu dan gula aren"
+Kahlua Coffee,Kopi Nako,kopi susu,dingin,27000,Es kopi susu rasa kahlua yang unik
+Kopi Babeh,Kopi Nako,kopi susu,dingin,21000,Kopi susu kental manis ala Vietnam drip
+Avocado Coffee,Kopi Nako,kopi susu,dingin,29000,Kopi dengan alpukat yang creamy
+Affogato,Kopi Nako,kopi susu,dingin,25000,Es krim vanilla disiram espresso panas
+Manual Brew,Kopi Nako,kopi hitam,dingin/panas,29000,Kopi seduh manual single origin yang harum
+Espresso,Kopi Nako,kopi hitam,panas,19000,Satu shot espresso pekat
+Chocolate Es,Kopi Nako,non-kopi,dingin,25000,Paduan cokelat Belgia dan dark chocolate
+Matcha Latte,Kopi Nako,non-kopi,dingin/panas,29000,Matcha latte yang lembut
+Asam Kaktus,Kopi Nako,non-kopi,dingin,29000,"Tamarind, jamu, agave dan leci yang segar"
+Es Kopi Aren,Kopi Titik Koma,kopi susu,dingin,20900,"Espresso, susu dan gula melaka yang manis"
+Es Kopi Aren Doppio,Kopi Titik Koma,kopi susu,dingin,26000,"Dua shot espresso, susu dan gula melaka yang strong"
+Es Kopi Madu,Kopi Titik Koma,kopi susu,dingin,23000,"Espresso, susu dan madu longan yang manis alami"
+Es Coklat Krispy,Kopi Titik Koma,non-kopi,dingin,32000,"Susu, cokelat dan coffee crispies yang renyah"
+Cold White,Kopi Titik Koma,kopi susu,dingin,32000,"Espresso, vanilla Indonesia dan susu yang lembut"
+Lychee Hibiscus Tea,Kopi Titik Koma,teh,dingin,26000,Teh hibiscus dan leci yang segar
+Bukan Sangria,Kopi Titik Koma,teh,dingin,32000,"Teh hibiscus, lemon, leci, stroberi dan calamansi"
+Java Tea,Kopi Titik Koma,teh,dingin,21000,"Teh hitam, cincau dan pandan yang segar"
+Kyoto Matcha Latte,Kopi Titik Koma,kopi susu,dingin,32000,"Espresso, susu kedelai dan matcha yang lembut"
+Manual Brew,Kopi Titik Koma,kopi hitam,dingin/panas,28000,Kopi single origin arabika pilihan yang harum
+Choco Mint Avantastic,Kopi Titik Koma,non-kopi,dingin,26000,Cokelat mint yang segar
+TOMORO Aren Latte,Kopi Tomoro,kopi susu,dingin/panas,18000,"Espresso, susu dan gula aren, menu paling laris Tomoro"
+Kopi Susu Aren,Kopi Tomoro,kopi susu,dingin/panas,22000,Kopi susu gula aren yang manis dan nagih
+Caffe Latte,Kopi Tomoro,kopi susu,dingin/panas,25000,Espresso dan susu yang lembut
+Cappuccino,Kopi Tomoro,kopi susu,dingin/panas,22000,"Espresso, susu dan busa yang tebal"
+Caffe Mocha,Kopi Tomoro,kopi susu,dingin/panas,23000,"Espresso, cokelat dan susu yang manis"
+Caramel Macchiato,Kopi Tomoro,kopi susu,dingin/panas,23000,"Espresso, susu dan karamel yang manis"
+TOMORO Coconut Latte,Kopi Tomoro,kopi susu,dingin,20000,Espresso dengan susu kelapa yang segar
+Coconut Aren Latte,Kopi Tomoro,kopi susu,dingin,22000,"Espresso, susu kelapa dan gula aren"
+Coconut Aren Frappe,Kopi Tomoro,kopi susu,dingin,23000,Frappe kelapa dan gula aren yang segar
+Coffee Frappe,Kopi Tomoro,kopi susu,dingin,22000,Kopi frappe dingin yang lembut
+TOMORO Oat Latte,Kopi Tomoro,kopi susu,dingin,22000,Espresso dengan susu oat yang lembut
+Manuka Oat Latte,Kopi Tomoro,kopi susu,dingin,28000,Oat latte dengan madu manuka yang manis alami
+Caffe Americano,Kopi Tomoro,kopi hitam,dingin/panas,15000,"Espresso dan air, kopi hitam yang ringan"
+Grapefruit Americano,Kopi Tomoro,kopi hitam,dingin,18000,Americano dengan grapefruit yang segar
+Kopi Oppa - Kopi Susu Korea,Kopi Chuseyo,kopi susu,dingin,19500,"Cafe latte blend Korea yang manis, menu signature Chuseyo"
+Kopi Unnie,Kopi Chuseyo,kopi susu,dingin,19500,Cafe latte ringan dan creamy untuk penikmat kopi santai
+Kopi Ahjussi,Kopi Chuseyo,kopi susu,dingin,25500,Double shot espresso kesukaan ahjussi Korea
+Kopi Moka,Kopi Chuseyo,kopi susu,dingin,25500,Dark chocolate premium dengan espresso
+Kopi Churum,Kopi Chuseyo,kopi susu,dingin,25500,Cafe latte dengan sentuhan sirup rum
+Caramel Macchiato,Kopi Chuseyo,kopi susu,dingin,30500,Latte karamel dengan foam creamy di atasnya
+Caramel Latte,Kopi Chuseyo,kopi susu,dingin,25500,Kopi aromatik dengan karamel yang manis
+Mint Latte,Kopi Chuseyo,kopi susu,dingin,30500,Latte mint yang dingin dan segar
+Dalgona Coffee,Kopi Chuseyo,kopi susu,dingin,25500,Kopi dalgona viral Korea yang manis dan creamy
+Spring Day,Kopi Chuseyo,non-kopi,dingin,25500,Minuman segar bertema cherry blossom yang manis
+Banana Uyu,Kopi Chuseyo,non-kopi,dingin,25500,Susu pisang khas Korea yang manis dan populer
+White Regal,Kopi Chuseyo,non-kopi,dingin,25500,Susu manis lembut dengan biskuit regal
+Mint Choco,Kopi Chuseyo,non-kopi,dingin,30500,Mint choco yang segar dan manis
+Peach Tea,Kopi Chuseyo,teh,dingin,20500,Teh persik dingin yang super segar

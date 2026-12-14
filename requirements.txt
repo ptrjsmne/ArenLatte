@@ -1,0 +1,7 @@
+flask
+pandas
+scikit-learn
+chromadb
+groq
+sentence-transformers
+python-dotenv
