@@ -58,6 +58,7 @@ class CoffeeChatbot:
             has_prefs = (
                 prefs.get("notes") or prefs.get("serving")
                 or prefs.get("category") or prefs.get("brand")
+                or prefs.get("max_price")
             )
             if not has_prefs and requested_n is None:
                 reply = generate_simple_reply(
@@ -95,9 +96,20 @@ class CoffeeChatbot:
         query = " ".join(query_parts)
         self.last_query = query
 
-        # 4. Retrieval via embedding (semantic search)
+        # 4. Retrieval hybrid: filter brand/kategori/penyajian/harga
+        #    dari preferensi LLM, lalu semantic search + reranking.
+        #    Harga juga diparsing retriever dari pesan asli user,
+        #    jadi tetap ketangkap walau LLM melewatkannya.
+        filters = {
+            "brand": prefs.get("brand"),
+            "category": prefs.get("category"),
+            "serving": prefs.get("serving"),
+            "max_price": prefs.get("max_price"),
+        }
         try:
-            results = self.retriever.retrieve(query, top_n=top_n)
+            results = self.retriever.retrieve(
+                f"{message} {query}", top_n=top_n, filters=filters
+            )
         except Exception as e:
             reply = f"Maaf, ada kendala teknis saat mencari menu: {e}"
             self.chat_history.append({"role": "assistant", "content": reply})

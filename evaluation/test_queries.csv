@@ -1,0 +1,21 @@
+query,category,brand,serving,keywords_any,max_price
+es kopi susu gula aren yang manis,kopi susu,,dingin,aren,
+kopi susu creamy dan manis,kopi susu,,,creamy,
+kopi hitam strong pahit buat begadang,kopi hitam,,,,
+americano dingin yang segar,,,dingin,americano,
+matcha creamy,,,,matcha,
+minuman cokelat yang manis,,,,cokelat;coklat,
+kopi karamel manis,,,,karamel,
+kopi susu harga di bawah Rp20.000,kopi susu,,,,20000
+minuman non-kopi dingin yang segar,non-kopi,,dingin,,
+teh dingin yang segar,teh,,dingin,,
+kopi panas buat pagi hari,,,panas,,
+kopi susu dari Fore Coffee,kopi susu,Fore Coffee,,,
+kopi kelapa yang segar,,,,kelapa,
+minuman dingin yang segar,,,dingin,segar,
+cafe latte susu yang lembut,kopi susu,,,latte,
+kopi vanilla manis,,,,vanilla;vanila,
+kopi susu boba manis,,,,boba,
+kopi murah harga maksimal Rp18.000,,,,,18000
+es kopi hitam dingin,kopi hitam,,dingin,,
+kopi susu panas buat santai,kopi susu,,panas,,

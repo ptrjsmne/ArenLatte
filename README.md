@@ -121,6 +121,49 @@ Catatan:
 - `recommender.py` (TF-IDF) dan `test_search.py` tidak dipakai oleh
   aplikasi Flask, tapi tetap ada sebagai bagian dari project.
 
+## Evaluasi akurasi rekomendasi
+
+ArenLatte adalah sistem rekomendasi (semantic search), bukan model
+klasifikasi, jadi akurasinya diukur dengan metrik rekomendasi:
+**Precision@3** (persen rekomendasi relevan di 3 teratas, dilaporkan
+sebagai akurasi rekomendasi), **Hit Rate@3**, **Recall@10**, dan
+**MRR@10**.
+
+Tahapannya:
+
+1. Siapkan query uji beserta kriteria menu yang dianggap relevan
+   (kategori, brand, penyajian, kata kunci, harga maksimum) di
+   `evaluation/test_queries.csv` (20 query).
+2. Ground truth ditentukan dari `data/menu_indonesia.csv`: menu yang
+   memenuhi semua kriteria query dianggap relevan.
+3. Setiap query dijalankan ke retriever, lalu 3 rekomendasi teratas
+   dibandingkan dengan ground truth.
+4. Rata-rata Precision@3 dari semua query adalah akurasi rekomendasinya.
+
+Jalankan (tidak butuh `GROQ_API_KEY`, yang dievaluasi retriever-nya):
+
+```bash
+python evaluate_accuracy.py
+```
+
+Hasil per query tersimpan di `evaluation/results.csv`
+(hasil sebelum revisi filter disimpan di `evaluation/results_baseline.csv`).
+
+Retriever-nya hybrid: filter metadata (brand, kategori, penyajian,
+harga maksimum) dari query/preferensi LLM, lalu semantic search,
+lalu reranking dengan bonus kata kunci rasa berbobot IDF
+(kata khas seperti "boba"/"vanilla" bobotnya lebih besar daripada
+kata umum seperti "manis").
+
+Hasil evaluasi 20 query uji (17 Desember 2026):
+
+| Metrik | Sebelum filter | Sesudah filter |
+|---|---|---|
+| Akurasi rekomendasi (Precision@3) | 68,34% | **95,00%** |
+| Hit Rate@3 | 85,00% | **100,00%** |
+| Recall@10 | 27,44% | **52,12%** |
+| MRR@10 | 0,806 | **1,000** |
+
 ## Struktur project
 
 ```
@@ -136,6 +179,9 @@ llm_helper.py       -> panggil LLM Groq (model openai/gpt-oss-120b)
 data/menu_indonesia.csv -> dataset 198 menu lokal (12 brand, lihat data/SUMBER_DATA.md)
 data/SUMBER_DATA.md -> sumber menu/harga + konvensi harga
 chroma_db/          -> vector database (sudah jadi)
+evaluate_accuracy.py -> evaluasi akurasi rekomendasi (Precision@3 dll.)
+evaluation/test_queries.csv -> 20 query uji + kriteria menu relevan
+evaluation/results.csv -> hasil evaluasi per query (dibuat otomatis)
 ```
 
 ## API

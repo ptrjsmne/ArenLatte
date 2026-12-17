@@ -68,6 +68,7 @@ Balas HANYA dengan JSON valid:
   "category": "kopi susu" atau "kopi hitam" atau "non-kopi" atau "teh" atau null,
   "brand": "Kopi Kenangan" atau "Janji Jiwa" atau "Fore Coffee" atau "Kopi Tuku" atau "Kopi Soe" atau "Kopi Kulo" atau "Kopi Lain Hati" atau "Kopi Anomali" atau "Kopi Nako" atau "Kopi Titik Koma" atau "Kopi Tomoro" atau "Kopi Chuseyo" atau null,
   "avoid": ["manis", "pahit", "susu", ...] atau [],
+  "max_price": angka harga maksimum dalam Rupiah (mis. 20000) atau null,
   "context": "ringkasan singkat preferensi user dalam bahasa Indonesia, maks 15 kata",
   "intent": "recommend" atau "greeting" atau "help" atau "thanks" atau "other"
 }}
@@ -76,6 +77,7 @@ Catatan:
 - "notes" berisi kata kunci rasa/karakter saja (pilih dari daftar di atas atau kata sejenis).
 - "serving": isi "dingin" kalau user minta es/dingin, "panas" kalau minta hangat/panas.
 - "brand": isi hanya kalau user menyebut nama brand-nya secara eksplisit.
+- "max_price": isi kalau user menyebut batas harga/budget (mis. "di bawah 20 ribu" -> 20000, "maksimal Rp18.000" -> 18000).
 """
     def call():
         return client.chat.completions.create(
@@ -87,12 +89,12 @@ Catatan:
     resp = safe_call(call)
     if resp is None:
         return {"notes": [], "serving": None, "category": None, "brand": None,
-                "avoid": [], "context": "", "intent": "other"}
+                "avoid": [], "max_price": None, "context": "", "intent": "other"}
     try:
         return json.loads(resp.choices[0].message.content)
     except Exception:
         return {"notes": [], "serving": None, "category": None, "brand": None,
-                "avoid": [], "context": "", "intent": "other"}
+                "avoid": [], "max_price": None, "context": "", "intent": "other"}
 
 
 def generate_reply(user_message, recommendations, preferences, chat_history=None, top_n=3):
